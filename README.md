@@ -1,0 +1,2 @@
+# BemFisio — demonstração ILVEX
+Abra index.html ou publique como projeto estático na Vercel. Edite config.js para personalizar textos, contatos, especialidades, cores e fotografias. As fotos fornecidas têm resolução baixa e foram convertidas para WebP. Botões demonstrativos não enviam mensagens. Horários e Instagram a confirmar. O noindex não restringe acesso público. Confirme autorização de uso das imagens e informações com a clínica.
